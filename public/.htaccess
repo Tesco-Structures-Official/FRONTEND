@@ -15,6 +15,38 @@
   RewriteCond %{HTTP_HOST} ^tescostructures\.com$ [NC]
   RewriteRule ^(.*)$ https://www.tescostructures.com/$1 [R=301,L]
 
+  # Old URL 301 redirects (from the "Redirect the URL" sheet; see scripts/redirect-map.json)
+  RewriteRule ^architectural/?$ https://www.tescostructures.com/architectural-design-structural-consultancy-chennai [R=301,L]
+  RewriteRule ^architecture\-interior/?$ https://www.tescostructures.com/architectural-design-structural-consultancy-chennai [R=301,L]
+  RewriteRule ^best\-peb\-contractors\-in\-chennai/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+  RewriteRule ^category/construction\-services/tensile\-roofing\-in\-chennai/?$ https://www.tescostructures.com/tensile-roofing-chennai [R=301,L]
+  RewriteRule ^category/pre\-engineered\-building/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+  RewriteRule ^civil/?$ https://www.tescostructures.com/civil-construction-services [R=301,L]
+  RewriteRule ^civil\-construction/?$ https://www.tescostructures.com/civil-construction-services [R=301,L]
+  RewriteRule ^design\-consultancy/?$ https://www.tescostructures.com/architectural-design-structural-consultancy-chennai [R=301,L]
+  RewriteRule ^industrial\-roofing\-contractors\-chennai/?$ https://www.tescostructures.com/roofing-solutions-chennai [R=301,L]
+  RewriteRule ^mangalore\-tile\-roofing/?$ https://www.tescostructures.com/roofing-solutions-chennai [R=301,L]
+  RewriteRule ^multistory\-steel\-building/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+  RewriteRule ^peb/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+  RewriteRule ^peb\-companies\-in\-chennai/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+  RewriteRule ^peb\-contractors/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+  RewriteRule ^pre\-engineered\-building/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+  RewriteRule ^roofing/?$ https://www.tescostructures.com/roofing-solutions-chennai [R=301,L]
+  RewriteRule ^roofing\-companies\-in\-chennai/?$ https://www.tescostructures.com/roofing-solutions-chennai [R=301,L]
+  RewriteRule ^roofing\-solutions\-in\-chennai/?$ https://www.tescostructures.com/roofing-solutions-chennai [R=301,L]
+  RewriteRule ^tag/budget\-friendly\-roofing\-solution/?$ https://www.tescostructures.com/roofing-solutions-chennai [R=301,L]
+  RewriteRule ^tag/chennai\-best\-peb\-contractors/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+  RewriteRule ^tag/multi\-story\-steel\-building\-chennai/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+  RewriteRule ^tag/peb\-contractors\-in\-chennai/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+  RewriteRule ^tag/roofing\-contractor\-in\-chennai/?$ https://www.tescostructures.com/roofing-solutions-chennai [R=301,L]
+  RewriteRule ^tag/steel\-building\-construction\-in\-chennai/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+  RewriteRule ^tag/top\-10\-peb\-companies\-in\-chennai/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+  RewriteRule ^tag/top\-10\-peb\-companies\-in\-india/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+  RewriteRule ^tag/top\-10\-peb\-companies\-in\-tamilnadu/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+  RewriteRule ^tensile\-roofing/?$ https://www.tescostructures.com/tensile-roofing-chennai [R=301,L]
+  RewriteRule ^tensile\-roofing\-expert\-in\-chennai/?$ https://www.tescostructures.com/tensile-roofing-chennai [R=301,L]
+  RewriteRule ^trusted\-peb\-construction\-company\-in\-chennai/?$ https://www.tescostructures.com/peb-contractors-in-chennai [R=301,L]
+
   # 0b) /blog has no index page on the server (was returning 403 Forbidden).
   #     Send it straight to the final careers URL in a single 301 hop.
   #     Individual posts under /blog/<slug>/ are NOT affected.

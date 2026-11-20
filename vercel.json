@@ -1,4 +1,306 @@
 {
+  "redirects": [
+    {
+      "source": "/best-peb-contractors-in-chennai",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/best-peb-contractors-in-chennai/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/pre-engineered-building",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/pre-engineered-building/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/peb",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/peb/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/peb-companies-in-chennai",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/peb-companies-in-chennai/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/pre-engineered-building",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/pre-engineered-building/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/trusted-peb-construction-company-in-chennai",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/trusted-peb-construction-company-in-chennai/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/peb-contractors",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/peb-contractors/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/peb-contractors-in-chennai",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/peb-contractors-in-chennai/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/top-10-peb-companies-in-india",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/top-10-peb-companies-in-india/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/chennai-best-peb-contractors",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/chennai-best-peb-contractors/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/top-10-peb-companies-in-tamilnadu",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/top-10-peb-companies-in-tamilnadu/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/top-10-peb-companies-in-chennai",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/top-10-peb-companies-in-chennai/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/multistory-steel-building",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/multistory-steel-building/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/steel-building-construction-in-chennai",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/steel-building-construction-in-chennai/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/multi-story-steel-building-chennai",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/multi-story-steel-building-chennai/",
+      "destination": "/peb-contractors-in-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tensile-roofing-expert-in-chennai",
+      "destination": "/tensile-roofing-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tensile-roofing-expert-in-chennai/",
+      "destination": "/tensile-roofing-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tensile-roofing",
+      "destination": "/tensile-roofing-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tensile-roofing/",
+      "destination": "/tensile-roofing-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/construction-services/tensile-roofing-in-chennai",
+      "destination": "/tensile-roofing-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/construction-services/tensile-roofing-in-chennai/",
+      "destination": "/tensile-roofing-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-companies-in-chennai",
+      "destination": "/roofing-solutions-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-companies-in-chennai/",
+      "destination": "/roofing-solutions-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/budget-friendly-roofing-solution",
+      "destination": "/roofing-solutions-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/budget-friendly-roofing-solution/",
+      "destination": "/roofing-solutions-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/roofing-contractor-in-chennai",
+      "destination": "/roofing-solutions-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/roofing-contractor-in-chennai/",
+      "destination": "/roofing-solutions-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing",
+      "destination": "/roofing-solutions-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing/",
+      "destination": "/roofing-solutions-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/industrial-roofing-contractors-chennai",
+      "destination": "/roofing-solutions-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/industrial-roofing-contractors-chennai/",
+      "destination": "/roofing-solutions-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-solutions-in-chennai",
+      "destination": "/roofing-solutions-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-solutions-in-chennai/",
+      "destination": "/roofing-solutions-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/mangalore-tile-roofing",
+      "destination": "/roofing-solutions-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/mangalore-tile-roofing/",
+      "destination": "/roofing-solutions-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/architecture-interior",
+      "destination": "/architectural-design-structural-consultancy-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/architecture-interior/",
+      "destination": "/architectural-design-structural-consultancy-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/architectural",
+      "destination": "/architectural-design-structural-consultancy-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/architectural/",
+      "destination": "/architectural-design-structural-consultancy-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/design-consultancy",
+      "destination": "/architectural-design-structural-consultancy-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/design-consultancy/",
+      "destination": "/architectural-design-structural-consultancy-chennai",
+      "statusCode": 301
+    },
+    {
+      "source": "/civil",
+      "destination": "/civil-construction-services",
+      "statusCode": 301
+    },
+    {
+      "source": "/civil/",
+      "destination": "/civil-construction-services",
+      "statusCode": 301
+    },
+    {
+      "source": "/civil-construction",
+      "destination": "/civil-construction-services",
+      "statusCode": 301
+    },
+    {
+      "source": "/civil-construction/",
+      "destination": "/civil-construction-services",
+      "statusCode": 301
+    }
+  ],
   "rewrites": [
     {
       "source": "/peb-contractors-in-chennai/",
