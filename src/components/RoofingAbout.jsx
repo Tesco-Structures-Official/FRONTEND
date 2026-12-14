@@ -19,7 +19,7 @@ const RoofingAbout = () => {
             
             <div className="roof-about-paragraphs">
               <p>
-                Most people looking for <a href="/roofing-solutions-chennai" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>roofing contractors in Chennai</a> eventually discover that the cheapest quote and the best job are rarely the same thing. We've gone into buildings after other contractors — Thiruvottiyur warehouse with four-year-old sheets already rusting through, a Perambur factory where the ridge cap lifted in Cyclone Michaung (December 2023) because fasteners weren't torqued to spec. That's not bad luck, that's wrong materials for the location and nobody checking the installation work.
+                Most people looking for <a href="/roofing-solutions-chennai/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>roofing contractors in Chennai</a> eventually discover that the cheapest quote and the best job are rarely the same thing. We've gone into buildings after other contractors — Thiruvottiyur warehouse with four-year-old sheets already rusting through, a Perambur factory where the ridge cap lifted in Cyclone Michaung (December 2023) because fasteners weren't torqued to spec. That's not bad luck, that's wrong materials for the location and nobody checking the installation work.
               </p>
               <p>
                 We're structured as a single point of contact from site survey to final handover. The same engineering desk that calculates your purlin spacing is the one signing off on the material procurement. When something needs sorting on site, there's one phone number. That's deliberate — split contracts between design and installation is where quality gaps live.

@@ -42,7 +42,7 @@ const faqData = [
   {
     id: 8,
     question: "What are glass roofing services in Chennai used for?",
-    answer: "Glass roofing services in Chennai are used for hotel lobbies, showroom atriums, corporate reception areas, and premium residential builds where light and aesthetics matter. Every installation needs proper <a href='/architectural-design-structural-consultancy-chennai' style='color:var(--primary-green);font-weight:700'>structural engineering for wind uplift</a>, thermal expansion, and overhead safety."
+    answer: "Glass roofing services in Chennai are used for hotel lobbies, showroom atriums, corporate reception areas, and premium residential builds where light and aesthetics matter. Every installation needs proper <a href='/architectural-design-structural-consultancy-chennai/' style='color:var(--primary-green);font-weight:700'>structural engineering for wind uplift</a>, thermal expansion, and overhead safety."
   },
   {
     id: 9,
@@ -57,7 +57,7 @@ const faqData = [
   {
     id: 11,
     question: "How do GI roofing contractors in South India work?",
-    answer: "<a href='/roofing-solutions-chennai' style='color:var(--primary-green);font-weight:700'>GI roofing contractors in South India</a> survey the site, calculate purlin spacing and wind load, then supply and erect colour-coated or Galvalume sheets with proper ridge and eave finishing. The better ones provide mill certificates with every material delivery and do a water-spray test before handover."
+    answer: "<a href='/roofing-solutions-chennai/' style='color:var(--primary-green);font-weight:700'>GI roofing contractors in South India</a> survey the site, calculate purlin spacing and wind load, then supply and erect colour-coated or Galvalume sheets with proper ridge and eave finishing. The better ones provide mill certificates with every material delivery and do a water-spray test before handover."
   },
   {
     id: 12,
@@ -67,7 +67,7 @@ const faqData = [
   {
     id: 13,
     question: "Are Mangalore tile roofing services available in Chennai?",
-    answer: "Yes — Mangalore tile roofing in Chennai is available for residential, institutional, and heritage buildings. As Mangalore roof tiles contractors across South India, we handle new installations and re-bedding of existing tile roofs where the <a href='/civil-construction-services' style='color:var(--primary-green);font-weight:700'>structure beneath</a> needs attention."
+    answer: "Yes — Mangalore tile roofing in Chennai is available for residential, institutional, and heritage buildings. As Mangalore roof tiles contractors across South India, we handle new installations and re-bedding of existing tile roofs where the <a href='/civil-construction-services/' style='color:var(--primary-green);font-weight:700'>structure beneath</a> needs attention."
   },
   {
     id: 14,

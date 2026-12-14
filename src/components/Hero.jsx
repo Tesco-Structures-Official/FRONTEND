@@ -23,12 +23,12 @@ const Hero = () => {
           </h2>
 
           <p className="hero-desc" style={{ color: '#aaa', fontSize: '1.1rem', margin: '20px 0', lineHeight: '1.6' }}>
-            We build <Link to="/peb-contractors-in-chennai" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>pre-engineered buildings</Link> and tensile structures, and we're right here in Chennai. A warehouse? A factory shed? A tensile canopy to shade the car park? Tell us what you need. Our own crew draws it up, cuts and welds the steel in our workshop, and puts it up on site. No middlemen, and no handing your project off to three different contractors.
+            We build <Link to="/peb-contractors-in-chennai/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>pre-engineered buildings</Link> and tensile structures, and we're right here in Chennai. A warehouse? A factory shed? A tensile canopy to shade the car park? Tell us what you need. Our own crew draws it up, cuts and welds the steel in our workshop, and puts it up on site. No middlemen, and no handing your project off to three different contractors.
           </p>
           
           <ul className="hero-features">
             <li><CheckCircle2 size={16} className="feature-icon" /> PEB warehouses and factory sheds that we design, build, and erect ourselves</li>
-            <li><CheckCircle2 size={16} className="feature-icon" /> <Link to="/tensile-roofing-chennai" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>Tensile membrane structures</Link>—car park shades, walkways, entrance canopies</li>
+            <li><CheckCircle2 size={16} className="feature-icon" /> <Link to="/tensile-roofing-chennai/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>Tensile membrane structures</Link>—car park shades, walkways, entrance canopies</li>
             <li><CheckCircle2 size={16} className="feature-icon" /> Steel cut and welded in our own workshop, so the quality sits with us.</li>
             <li><CheckCircle2 size={16} className="feature-icon" /> Built for local wind and load conditions, not copy-paste specs</li>
             <li><CheckCircle2 size={16} className="feature-icon" /> You get one person to call right through to handover.</li>

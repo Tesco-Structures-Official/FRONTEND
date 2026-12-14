@@ -7,7 +7,7 @@ const faqData = [
   {
     id: 1,
     question: "What is Architectural Design & Structural Consultancy?",
-    answer: "<a href='/architectural-design-structural-consultancy-chennai' style='color:var(--primary-green);font-weight:700'>Architectural Design &amp; Structural Consultancy</a> is building design and structural engineering handled together under one engagement. The architect covers layouts, elevations, and approval drawings; the structural engineer makes sure the building carries its loads safely. When both work off the same BIM model, coordination happens during design and not as a problem on site."
+    answer: "<a href='/architectural-design-structural-consultancy-chennai/' style='color:var(--primary-green);font-weight:700'>Architectural Design &amp; Structural Consultancy</a> is building design and structural engineering handled together under one engagement. The architect covers layouts, elevations, and approval drawings; the structural engineer makes sure the building carries its loads safely. When both work off the same BIM model, coordination happens during design and not as a problem on site."
   },
   {
     id: 2,
@@ -47,7 +47,7 @@ const faqData = [
   {
     id: 9,
     question: "What services does a Structural Architectural Consultancy provide?",
-    answer: "Structural analysis and design, architectural drawings for CMDA and DTCP approvals, BIM coordination, GFC drawing sets, stability certificates, MEP integration, 3D visualization, <a href='/roofing-solutions-chennai' style='color:var(--primary-green);font-weight:700'>roofing system design</a>, and construction-phase support. A full-service structural architectural consultancy covers what multiple separate consultants would typically handle across different contracts."
+    answer: "Structural analysis and design, architectural drawings for CMDA and DTCP approvals, BIM coordination, GFC drawing sets, stability certificates, MEP integration, 3D visualization, <a href='/roofing-solutions-chennai/' style='color:var(--primary-green);font-weight:700'>roofing system design</a>, and construction-phase support. A full-service structural architectural consultancy covers what multiple separate consultants would typically handle across different contracts."
   },
   {
     id: 10,
@@ -62,7 +62,7 @@ const faqData = [
   {
     id: 12,
     question: "How can Structural Consultancy Services in Chennai help my project?",
-    answer: "Chennai's soil varies across zones — from rock and hard laterite in some parts of the city to loose alluvial deposits near the coast and river belts. Structural consultancy services in Chennai from a team that's worked across the city means <a href='/civil-construction-services' style='color:var(--primary-green);font-weight:700'>foundation recommendations</a> and structural details suited to what's actually in the ground, not generic solutions copied from another project."
+    answer: "Chennai's soil varies across zones — from rock and hard laterite in some parts of the city to loose alluvial deposits near the coast and river belts. Structural consultancy services in Chennai from a team that's worked across the city means <a href='/civil-construction-services/' style='color:var(--primary-green);font-weight:700'>foundation recommendations</a> and structural details suited to what's actually in the ground, not generic solutions copied from another project."
   },
   {
     id: 13,
@@ -72,7 +72,7 @@ const faqData = [
   {
     id: 14,
     question: "What are the benefits of Residential and Commercial Architectural Design across South India?",
-    answer: "Residential architectural design in Chennai covers CMDA approval requirements, ECR and OMR site constraints, and local building norms for villas, apartments, and layouts. Commercial architectural design across South India covers offices, retail, mixed-use, and institutional projects &mdash; many finished with <a href='/tensile-roofing-chennai' style='color:var(--primary-green);font-weight:700'>tensile canopy roofs</a> over parking and assembly areas &mdash; where coordination with structural, MEP, and approval teams matters more. Having one firm handle both means continuity across the full design scope and fewer handoff problems between disciplines."
+    answer: "Residential architectural design in Chennai covers CMDA approval requirements, ECR and OMR site constraints, and local building norms for villas, apartments, and layouts. Commercial architectural design across South India covers offices, retail, mixed-use, and institutional projects &mdash; many finished with <a href='/tensile-roofing-chennai/' style='color:var(--primary-green);font-weight:700'>tensile canopy roofs</a> over parking and assembly areas &mdash; where coordination with structural, MEP, and approval teams matters more. Having one firm handle both means continuity across the full design scope and fewer handoff problems between disciplines."
   }
 ];
 

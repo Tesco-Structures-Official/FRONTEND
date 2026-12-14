@@ -6,7 +6,7 @@ const TensileWhyChoose = () => {
     "15 years as tensile roofing contractors in Chennai — sea air, 180mm/hr monsoon drainage, 44°C ambient steel specs. Those numbers come from real projects, not standard tables.",
     "Our own crews — not subcontractors — have put up 350+ spans as tensile roofing fabricators in Chennai and across Tamil Nadu, AP, Karnataka, Kerala, and Telangana. We know what failing tensile work looks like at year three.",
     "PVC, PVDF, or PTFE — specified to your site, exposure, and service life before any tensile fabric structure installation begins. Data sheet on the table first. No upselling, no margin games.",
-    "Every tensile roof structure installation we do is <a href='/architectural-design-structural-consultancy-chennai' style='color:var(--primary-green);font-weight:700'>wind-load calculated to IS:875</a> for your site, not a regional average. Seismic compliance to your actual zone. Monsoon drainage sized for real Tamil Nadu rainfall.",
+    "Every tensile roof structure installation we do is <a href='/architectural-design-structural-consultancy-chennai/' style='color:var(--primary-green);font-weight:700'>wind-load calculated to IS:875</a> for your site, not a regional average. Seismic compliance to your actual zone. Monsoon drainage sized for real Tamil Nadu rainfall.",
     "Hypar, conical, barrel vault, dome, custom free-form — every form of architectural tensile structure fabricated and field-tensioned across South India. We'll tell you which fits your anchor conditions and budget.",
     "As your tensile structure contractor from site visit to handover — one team, no handoffs. When something comes up mid-installation, there's no debate about who owns it. We do."
   ];

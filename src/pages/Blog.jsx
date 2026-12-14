@@ -85,7 +85,7 @@ const Blog = () => {
           <div className="blog-posts-grid">
             {filteredPosts.map((post) => (
               post.slug ? (
-                <Link className="blog-card blog-card--clickable" key={post.id} to={`/blog/${post.slug}`}>
+                <Link className="blog-card blog-card--clickable" key={post.id} to={`/blog/${post.slug}/`}>
                   <div className="blog-card-img-wrapper">
                     <img src={post.image} alt={post.title} className="blog-card-img" />
                   </div>

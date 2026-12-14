@@ -8,7 +8,7 @@ const testimonials = [
     role: "Managing Director",
     initials: "VK",
     color: "#68D61B", // Brand green
-    quote: "Tesco Structures exceeded our expectations with their professionalism and engineering expertise. From planning to project completion, every stage was handled with precision, delivering a <a href='/peb-contractors-in-chennai' style='color:var(--primary-green);font-weight:700'>high-quality PEB solution</a> on time and within budget."
+    quote: "Tesco Structures exceeded our expectations with their professionalism and engineering expertise. From planning to project completion, every stage was handled with precision, delivering a <a href='/peb-contractors-in-chennai/' style='color:var(--primary-green);font-weight:700'>high-quality PEB solution</a> on time and within budget."
   },
   {
     id: 2,

@@ -20,7 +20,7 @@ const ArchHero = () => {
           </h1>
           
           <p className="arch-hero-desc">
-            We're a Chennai-based <a href="/architectural-design-structural-consultancy-chennai" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>architectural and structural engineering</a> firm. In 15 years we've handled 150-plus projects across Tamil Nadu and South India, from residential designs and industrial sheds to commercial buildings, all done by the same in-house team from first brief to final drawings.
+            We're a Chennai-based <a href="/architectural-design-structural-consultancy-chennai/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>architectural and structural engineering</a> firm. In 15 years we've handled 150-plus projects across Tamil Nadu and South India, from residential designs and industrial sheds to commercial buildings, all done by the same in-house team from first brief to final drawings.
           </p>
           
           <div className="arch-hero-actions">

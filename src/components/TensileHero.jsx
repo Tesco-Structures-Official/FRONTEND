@@ -20,7 +20,7 @@ const TensileHero = () => {
           </h2>
           
           <p className="tensile-hero-desc">
-            Fifteen years delivering <a href="/tensile-roofing-chennai" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>tensile roofing services in Chennai</a>. 350 tensile structures across South India — car parking tensile canopies on the OMR, stadium covers in Coimbatore, resort entrances along ECR. We're the tensile structure company in Chennai that's built in every condition this climate produces. Bring us your site. We'll tell you exactly what it needs and what it'll cost.
+            Fifteen years delivering <a href="/tensile-roofing-chennai/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>tensile roofing services in Chennai</a>. 350 tensile structures across South India — car parking tensile canopies on the OMR, stadium covers in Coimbatore, resort entrances along ECR. We're the tensile structure company in Chennai that's built in every condition this climate produces. Bring us your site. We'll tell you exactly what it needs and what it'll cost.
           </p>
           
           <div className="tensile-hero-actions">

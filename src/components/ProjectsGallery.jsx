@@ -37,7 +37,7 @@ const projects = [
   {
     id: 6,
     title: 'Standing Seam Roof',
-    desc: 'Leak-proof, premium <a href="/roofing-solutions-chennai" style="color:var(--primary-green);font-weight:700">standing seam roofing systems</a> installed on commercial complexes in Gurgaon.',
+    desc: 'Leak-proof, premium <a href="/roofing-solutions-chennai/" style="color:var(--primary-green);font-weight:700">standing seam roofing systems</a> installed on commercial complexes in Gurgaon.',
     img: '/gallery_standing_seam.png'
   },
   {

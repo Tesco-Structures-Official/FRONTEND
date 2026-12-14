@@ -25,7 +25,7 @@ const tensileSectorsData = [
     icon: <Store size={20} />,
     image: '/images/tensile_commercial_1781085980818.png',
     cardTitle: 'Commercial Plaza Canopies',
-    summary: 'Shopping plazas live or die on footfall. Our <a href="/tensile-roofing-chennai" style="color:var(--primary-green);font-weight:700">Tensile Fabric Structures</a> turn open courtyards into shaded, comfortable gathering spots without blocking the light that keeps a plaza feeling alive — a roof that doubles as a landmark.',
+    summary: 'Shopping plazas live or die on footfall. Our <a href="/tensile-roofing-chennai/" style="color:var(--primary-green);font-weight:700">Tensile Fabric Structures</a> turn open courtyards into shaded, comfortable gathering spots without blocking the light that keeps a plaza feeling alive — a roof that doubles as a landmark.',
     features: [
       {
         icon: <Sun size={20} className="feature-green-icon" />,

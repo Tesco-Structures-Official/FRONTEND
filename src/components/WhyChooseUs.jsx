@@ -36,7 +36,7 @@ const WhyChooseUs = () => {
             </div>
             <h3 className="card-title-main">15 Years of PEB & Tensile Work</h3>
             <p className="card-desc-main">
-              We've been steady <a href="/peb-contractors-in-chennai" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>PEB contractors in Chennai</a> for 15 years, putting up everything from wide-span warehouses to tensile structures right across South India. That's a lot of jobs, and a lot of lessons we don't have to learn on yours.
+              We've been steady <a href="/peb-contractors-in-chennai/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>PEB contractors in Chennai</a> for 15 years, putting up everything from wide-span warehouses to tensile structures right across South India. That's a lot of jobs, and a lot of lessons we don't have to learn on yours.
             </p>
             <div className="card-image-wrapper">
               <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=2071&auto=format&fit=crop" alt="Steel Structure" />

@@ -8,7 +8,7 @@ const PebWhyChoose = () => {
     "One of Tamil Nadu's most active PEB construction companies for 15+ years — not a pitch, a track record you can verify client by client.",
     "Turnkey PEB contractors with pan-India reach — Karnataka, AP, Telangana, Kerala — with the accountability of a Chennai-rooted team.",
     "500+ industrial sheds, factory buildings and warehouse construction projects handed over across South India. On time. Every time.",
-    "From <a href='/architectural-design-structural-consultancy-chennai' style='color:var(--primary-green);font-weight:700'>structural drawing</a> to PEB erection in Tamil Nadu — one contract, one contact, zero gaps. That's how we work."
+    "From <a href='/architectural-design-structural-consultancy-chennai/' style='color:var(--primary-green);font-weight:700'>structural drawing</a> to PEB erection in Tamil Nadu — one contract, one contact, zero gaps. That's how we work."
   ];
 
   return (

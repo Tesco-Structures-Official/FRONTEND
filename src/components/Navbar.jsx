@@ -31,17 +31,17 @@ const Navbar = () => {
         
         <nav className={`nav-links ${menuOpen ? 'open' : ''}`}>
           <Link to="/" className={location.pathname === '/' ? 'active' : ''} onClick={() => setMenuOpen(false)}>Home</Link>
-          <Link to="/about-us" className={location.pathname === '/about-us' ? 'active' : ''} onClick={() => setMenuOpen(false)}>About Us</Link>
+          <Link to="/about-us/" className={location.pathname === '/about-us/' ? 'active' : ''} onClick={() => setMenuOpen(false)}>About Us</Link>
           <div className="nav-item-dropdown">
             <span className="dropdown-trigger">
               Services <ChevronDown size={16} />
             </span>
             <div className="dropdown-menu">
-              <Link to="/peb-contractors-in-chennai" onClick={() => setMenuOpen(false)}>Pre-Engineered Building (PEB)</Link>
-              <Link to="/tensile-roofing-chennai" onClick={() => setMenuOpen(false)}>Tensile Roofing</Link>
-              <Link to="/civil-construction-services" onClick={() => setMenuOpen(false)}>Civil Construction</Link>
-              <Link to="/architectural-design-structural-consultancy-chennai" onClick={() => setMenuOpen(false)}>Architectural Design & Structural Consultancy</Link>
-              <Link to="/roofing-solutions-chennai" onClick={() => setMenuOpen(false)}>All Type of Roofing</Link>
+              <Link to="/peb-contractors-in-chennai/" onClick={() => setMenuOpen(false)}>Pre-Engineered Building (PEB)</Link>
+              <Link to="/tensile-roofing-chennai/" onClick={() => setMenuOpen(false)}>Tensile Roofing</Link>
+              <Link to="/civil-construction-services/" onClick={() => setMenuOpen(false)}>Civil Construction</Link>
+              <Link to="/architectural-design-structural-consultancy-chennai/" onClick={() => setMenuOpen(false)}>Architectural Design & Structural Consultancy</Link>
+              <Link to="/roofing-solutions-chennai/" onClick={() => setMenuOpen(false)}>All Type of Roofing</Link>
             </div>
           </div>
           <div className={`nav-item-dropdown brochure-dropdown ${brochureOpen ? 'open' : ''}`}>
@@ -63,7 +63,7 @@ const Navbar = () => {
             </div>
           </div>
           <Link to="/blog" className={location.pathname === '/blog' ? 'active' : ''} onClick={() => setMenuOpen(false)}>Blog</Link>
-          <Link to="/careers" className={location.pathname === '/careers' ? 'active' : ''} onClick={() => setMenuOpen(false)}>Careers</Link>
+          <Link to="/careers/" className={location.pathname === '/careers/' ? 'active' : ''} onClick={() => setMenuOpen(false)}>Careers</Link>
           <div className="mobile-only-contact-item">
             <Link to="/contact" className="contact-btn" onClick={() => setMenuOpen(false)}>Contact</Link>
           </div>

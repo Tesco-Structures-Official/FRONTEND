@@ -6,7 +6,7 @@ const RoofingWhyChoose = () => {
     "For industrial GI roofing in Chennai and coastal South India, we use Galvalume AZ-150 alloy — standard zinc GI this close to the Bay of Bengal is a decision clients regret by year five",
     "Standing seam with double-lock joints expands and contracts with summer heat without opening up gaps — which is where every so-called leak-proof roof eventually fails",
     "Acoustic insulation isn't optional for occupied buildings under a metal roof — Tamil Nadu monsoon rain on bare sheet hits around 70 dB; we spec the barrier before it becomes a noise complaint",
-    "Every project gets a <a href='/architectural-design-structural-consultancy-chennai' style='color:var(--primary-green);font-weight:700'>structural calculation with real wind load numbers</a> for your zone — not a copy of a previous report with the address edited out",
+    "Every project gets a <a href='/architectural-design-structural-consultancy-chennai/' style='color:var(--primary-green);font-weight:700'>structural calculation with real wind load numbers</a> for your zone — not a copy of a previous report with the address edited out",
     "Design, supply, fabrication, installation — all handled in-house; when something needs adjusting on site, no one's waiting on a third-party subcontractor to respond",
     "Water-spray test before handover, leak warranty in writing — an actual signed document, not a line in a brochure"
   ];

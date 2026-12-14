@@ -21,7 +21,7 @@ const CivilHero = () => {
           </h1>
           
           <p className="civil-hero-desc">
-            From Chennai's coastal foundations to Coimbatore's laterite hills, Madurai's black cotton soil to Trichy's Cauvery delta — 15 years of building across Tamil Nadu's toughest ground conditions. <a href="/civil-construction-services" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>Civil construction services</a> done right, handed over with every test record, across South India.
+            From Chennai's coastal foundations to Coimbatore's laterite hills, Madurai's black cotton soil to Trichy's Cauvery delta — 15 years of building across Tamil Nadu's toughest ground conditions. <a href="/civil-construction-services/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>Civil construction services</a> done right, handed over with every test record, across South India.
           </p>
           
           <div className="civil-hero-actions">

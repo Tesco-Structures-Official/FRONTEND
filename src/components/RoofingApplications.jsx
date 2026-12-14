@@ -6,7 +6,7 @@ const applications = [
   { 
     id: 'roof-app-1', 
     title: 'Tensile Roofing',
-    linkTo: '/tensile-roofing-chennai', 
+    linkTo: '/tensile-roofing-chennai/', 
     desc: 'High-tension membrane over a welded steel frame — right for large column-free spans. Bus bays, petrol forecourts, entry plazas across Chennai. UV-stable, waterproof, and engineered to your site\'s specific wind load.', 
     image: '/images/transit_hub_tensile.png' 
   },

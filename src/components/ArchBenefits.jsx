@@ -26,7 +26,7 @@ const benefits = [
   {
     id: '04',
     title: 'Steel & PEB Design',
-    linkTo: '/peb-contractors-in-chennai',
+    linkTo: '/peb-contractors-in-chennai/',
     desc: 'Pre-engineered buildings for warehouses, sheds, and factories. Detailed down to anchor bolts and connection plates.',
     icon: <Layers size={40} className="benefit-icon" />,
     colorClass: 'bg-arch-4'

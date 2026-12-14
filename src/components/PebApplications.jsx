@@ -10,7 +10,7 @@ const applications = [
   { id: 'app-5', title: 'Warehouse & Logistics', desc: 'Warehouse construction in Chennai — high-bay, 3PL, e-commerce and cold-chain ready.', image: '/app_warehouse_1781254969601.png' },
   { id: 'app-6', title: 'Marriage Halls', desc: 'Steel structure marriage halls in Tamil Nadu — wide spans, fast delivery, low maintenance.', image: '/app_marriage_hall_1781254983025.png' },
   { id: 'app-7', title: 'Hospitals & Healthcare', desc: 'Industrial-grade PEB frames designed per IS:1893 — wind and seismic load compliant.', image: '/app_hospitals_1781254995147.png' },
-  { id: 'app-8', title: 'Multi-storey Steel Buildings', linkTo: '/architectural-design-structural-consultancy-chennai', desc: 'Pre-engineered steel buildings in Chennai — 2 to 6 floors with RCC composite decks.', image: '/app_multi_story_1781255008922.png' },
+  { id: 'app-8', title: 'Multi-storey Steel Buildings', linkTo: '/architectural-design-structural-consultancy-chennai/', desc: 'Pre-engineered steel buildings in Chennai — 2 to 6 floors with RCC composite decks.', image: '/app_multi_story_1781255008922.png' },
   { id: 'app-9', title: 'Commercial & Retail Spaces', desc: 'Metal building contractors for showrooms, hypermarkets and mixed-use retail centres.', image: '/peb_about_img.png' },
 ];
 

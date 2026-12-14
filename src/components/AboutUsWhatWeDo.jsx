@@ -4,31 +4,31 @@ import './AboutUsWhatWeDo.css';
 const services = [
   {
     id: '01',
-    title: 'Pre-Engineered Building (PEB)', linkTo: '/peb-contractors-in-chennai',
+    title: 'Pre-Engineered Building (PEB)', linkTo: '/peb-contractors-in-chennai/',
     desc: 'Custom-designed PEB structures fabricated in-house and erected fast — warehouses, factories and clear-span sheds built to spec.',
     icon: Building2,
   },
   {
     id: '02',
-    title: 'Tensile Roofing', linkTo: '/tensile-roofing-chennai',
+    title: 'Tensile Roofing', linkTo: '/tensile-roofing-chennai/',
     desc: 'Durable, architectural tensile roofing and fabric canopies that combine wide-span coverage with a striking, modern look.',
     icon: Layers,
   },
   {
     id: '03',
-    title: 'Civil Construction', linkTo: '/civil-construction-services',
+    title: 'Civil Construction', linkTo: '/civil-construction-services/',
     desc: 'Strong, reliable civil construction — foundations, flooring and site works engineered to carry your structure for decades.',
     icon: Hammer,
   },
   {
     id: '04',
-    title: 'Architectural Design & Structural Consultancy', linkTo: '/architectural-design-structural-consultancy-chennai',
+    title: 'Architectural Design & Structural Consultancy', linkTo: '/architectural-design-structural-consultancy-chennai/',
     desc: 'End-to-end architectural design and structural consultancy — from concept drawings to load analysis and approvals.',
     icon: PenTool,
   },
   {
     id: '05',
-    title: 'All Types of Roofing', linkTo: '/roofing-solutions-chennai',
+    title: 'All Types of Roofing', linkTo: '/roofing-solutions-chennai/',
     desc: 'Complete roofing solutions — metal sheet, insulated, polycarbonate and curved roofing for every kind of industrial space.',
     icon: Settings,
   }

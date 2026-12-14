@@ -16,7 +16,7 @@ const ManufacturingHub = () => {
           </h2>
           
           <p className="hub-desc">
-            We run our own PEB manufacturing hub here in Chennai - a 1,50,000 sq.ft facility that turns out up to 20,000 tons of fabricated steel a year. We're a hands-on PEB building manufacturer, not a middleman who farms the work out. Design, steel, and the crew that erects it all sit under one roof, which is how we deliver proper design & build turnkey EPC solutions. It's also why, after 15 years, we're on the short list of pre-engineered building manufacturers - and the <a href="/peb-contractors-in-chennai" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>PEB manufacturers in Chennai</a> - that clients actually call back.
+            We run our own PEB manufacturing hub here in Chennai - a 1,50,000 sq.ft facility that turns out up to 20,000 tons of fabricated steel a year. We're a hands-on PEB building manufacturer, not a middleman who farms the work out. Design, steel, and the crew that erects it all sit under one roof, which is how we deliver proper design & build turnkey EPC solutions. It's also why, after 15 years, we're on the short list of pre-engineered building manufacturers - and the <a href="/peb-contractors-in-chennai/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>PEB manufacturers in Chennai</a> - that clients actually call back.
           </p>
 
           <div className="hub-stats-grid">

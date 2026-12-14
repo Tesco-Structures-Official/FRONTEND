@@ -31,7 +31,7 @@ const sectorsData = [
     icon: <Package size={20} />,
     image: '/images/logistics_peb_1781084666051.png',
     cardTitle: 'Smart Warehousing Infrastructure',
-    summary: 'Honest <a href="/peb-contractors-in-chennai" style="color:var(--primary-green);font-weight:700">PEB warehouse construction in Chennai</a> - industrial warehouse sheds handed over ready to load.',
+    summary: 'Honest <a href="/peb-contractors-in-chennai/" style="color:var(--primary-green);font-weight:700">PEB warehouse construction in Chennai</a> - industrial warehouse sheds handed over ready to load.',
     features: [
       {
         icon: <Box size={20} className="feature-green-icon" />,
@@ -182,7 +182,7 @@ const sectorsData = [
   {
     id: 5,
     category: 'ARCHITECTURE',
-    title: 'Multi Storey Buildings', linkTo: '/architectural-design-structural-consultancy-chennai',
+    title: 'Multi Storey Buildings', linkTo: '/architectural-design-structural-consultancy-chennai/',
     icon: <Building2 size={20} />,
     image: '/images/multistorey_peb_1781084746624.png',
     cardTitle: 'Multi-Storey Steel Buildings',
@@ -275,7 +275,7 @@ const sectorsData = [
   {
     id: 8,
     category: 'CIVIC',
-    title: 'Infrastructure Projects', linkTo: '/civil-construction-services',
+    title: 'Infrastructure Projects', linkTo: '/civil-construction-services/',
     icon: <Landmark size={20} />,
     image: '/images/civic_peb_1781084788786.png',
     cardTitle: 'Public & Civic Infrastructure',

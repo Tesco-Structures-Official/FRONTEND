@@ -24,7 +24,7 @@ const projects = [
   {
     id: 4,
     title: 'Tensile Canopy Designs',
-    linkTo: '/tensile-roofing-chennai',
+    linkTo: '/tensile-roofing-chennai/',
     desc: 'Tensile canopy work by our building structural consultants in Chennai. Anchor loads and foundation reactions checked against IS codes before drawings went to the fabricator.',
     image: '/images/arch_portfolio_4.png'
   },

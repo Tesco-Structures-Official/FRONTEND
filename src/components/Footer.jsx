@@ -8,15 +8,17 @@ const Footer = () => {
   const { pathname } = useLocation();
   const H2_FOOTER_PAGES = [
     '/',
-    '/peb-contractors-in-chennai', '/peb-contractors-in-chennai/',
-    '/tensile-roofing-chennai', '/tensile-roofing-chennai/',
-    '/civil-construction-services', '/civil-construction-services/',
-    '/architectural-design-structural-consultancy-chennai', '/architectural-design-structural-consultancy-chennai/',
-    '/roofing-solutions-chennai', '/roofing-solutions-chennai/',
-    '/about-us', '/about-us/',
-    '/careers', '/careers/',
+    '/peb-contractors-in-chennai',
+    '/tensile-roofing-chennai',
+    '/civil-construction-services',
+    '/architectural-design-structural-consultancy-chennai',
+    '/roofing-solutions-chennai',
+    '/about-us',
+    '/careers',
   ];
-  const FooterHeading = H2_FOOTER_PAGES.includes(pathname) ? 'h2' : 'h4';
+  // Pages live at '/page/'; compare without the trailing slash.
+  const path = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
+  const FooterHeading = H2_FOOTER_PAGES.includes(path) ? 'h2' : 'h4';
   return (
     <footer className="footer-section">
       <div className="footer-shade-container">
@@ -31,7 +33,7 @@ const Footer = () => {
               <img src="/ts-logo.png" alt="Tesco Structures Logo" style={{ height: '40px', width: 'auto' }} />
             </div>
             <p className="footer-desc">
-              Delivering world-class <a href="/peb-contractors-in-chennai" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>Pre-Engineered Buildings</a> and <a href="/tensile-roofing-chennai" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>tensile fabric structures</a> with uncompromising quality, speed, and precision engineering.
+              Delivering world-class <a href="/peb-contractors-in-chennai/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>Pre-Engineered Buildings</a> and <a href="/tensile-roofing-chennai/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>tensile fabric structures</a> with uncompromising quality, speed, and precision engineering.
             </p>
             <div className="social-links">
               <a href="https://www.linkedin.com/company/109563823/" aria-label="LinkedIn" target="_blank" rel="noreferrer">
@@ -60,10 +62,10 @@ const Footer = () => {
             <FooterHeading className="footer-heading">Quick Links</FooterHeading>
             <ul className="footer-links">
               <li><a href="/">Home</a></li>
-              <li><a href="/about-us">About Us</a></li>
+              <li><a href="/about-us/">About Us</a></li>
               <li><a href="/TESCO STRUCTURES BROUCHER.pdf" download="Tesco-Structures-Brochure.pdf">Brochure</a></li>
               <li><a href="/blog">Blog</a></li>
-              <li><a href="/careers">Careers</a></li>
+              <li><a href="/careers/">Careers</a></li>
               <li><a href="/contact">Contact</a></li>
             </ul>
           </div>
@@ -72,11 +74,11 @@ const Footer = () => {
           <div className="footer-col">
             <FooterHeading className="footer-heading">Our Services</FooterHeading>
             <ul className="footer-links">
-              <li><a href="/peb-contractors-in-chennai">Pre-Engineered Building (PEB)</a></li>
-              <li><a href="/tensile-roofing-chennai">Tensile Roofing</a></li>
-              <li><a href="/civil-construction-services">Civil Construction</a></li>
-              <li><a href="/architectural-design-structural-consultancy-chennai">Architectural Design & Structural Consultancy</a></li>
-              <li><a href="/roofing-solutions-chennai">All Type of Roofing</a></li>
+              <li><a href="/peb-contractors-in-chennai/">Pre-Engineered Building (PEB)</a></li>
+              <li><a href="/tensile-roofing-chennai/">Tensile Roofing</a></li>
+              <li><a href="/civil-construction-services/">Civil Construction</a></li>
+              <li><a href="/architectural-design-structural-consultancy-chennai/">Architectural Design & Structural Consultancy</a></li>
+              <li><a href="/roofing-solutions-chennai/">All Type of Roofing</a></li>
             </ul>
           </div>
 

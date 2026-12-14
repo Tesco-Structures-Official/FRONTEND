@@ -4,7 +4,7 @@ import './CivilWhyChoose.css';
 const CivilWhyChoose = () => {
   const points = [
     "Chennai coastal soil, Coimbatore laterite, Trichy delta zones, Madurai black cotton — 15 years of civil construction means we've worked every soil type in Tamil Nadu. No ground surprises us anymore.",
-    "Every civil construction design drawing is <a href='/architectural-design-structural-consultancy-chennai' style='color:var(--primary-green);font-weight:700'>signed by a licensed structural engineer</a>. IS 456, IS 1893, IS 13920 — on every project, not just the ones where the client asks.",
+    "Every civil construction design drawing is <a href='/architectural-design-structural-consultancy-chennai/' style='color:var(--primary-green);font-weight:700'>signed by a licensed structural engineer</a>. IS 456, IS 1893, IS 13920 — on every project, not just the ones where the client asks.",
     "Soil investigation before every civil construction project. We've seen what happens near Chennai's coast when that step is skipped. We don't skip it.",
     "RMC plants, rebar yards, waterproofing suppliers — our Tamil Nadu supply network keeps civil works construction moving. Your pour schedule doesn't wait for a delayed truck.",
     "One engineer, one number, one weekly update. On our civil construction sites, problems get reported to you — not buried in the final bill.",

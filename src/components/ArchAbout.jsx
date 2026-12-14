@@ -25,7 +25,7 @@ const ArchAbout = () => {
                 The team covers architectural design and structural engineering from first sketch through to GFC drawing sets. STAAD Pro and ETABS analysis, BIM coordination, CMDA documentation, and stability certification are handled internally. When something changes on the architectural side, the structural team picks it up the same week.
               </p>
               <p>
-                Design is only the start. When you're ready to build, the same group takes it to site &mdash; our <a href="/civil-construction-services" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>civil construction team</a> handles the foundations and frame, and we fit out the envelope with an <a href="/roofing-solutions-chennai" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>all-type roofing system</a> to match the design intent.
+                Design is only the start. When you're ready to build, the same group takes it to site &mdash; our <a href="/civil-construction-services/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>civil construction team</a> handles the foundations and frame, and we fit out the envelope with an <a href="/roofing-solutions-chennai/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>all-type roofing system</a> to match the design intent.
               </p>
             </div>
           </div>

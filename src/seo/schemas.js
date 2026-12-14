@@ -885,7 +885,7 @@ export const aboutSchemas = [
         "@type": "ListItem",
         "position": 2,
         "name": "About Us",
-        "item": "https://www.tescostructures.com/about-us"
+        "item": "https://www.tescostructures.com/about-us/"
       }
     ]
   },
@@ -893,7 +893,7 @@ export const aboutSchemas = [
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "About Us –  Tesco Structures | Steel Building Experts",
-    "url": "https://www.tescostructures.com/about-us",
+    "url": "https://www.tescostructures.com/about-us/",
     "description": "Meet Tesco Structures: South India's trusted PEB and steel structure company. 15+ years of turnkey warehouses, factories & sheds —  on budget, on time, built to last."
   }
 ];
@@ -913,7 +913,7 @@ export const careersSchemas = [
         "@type": "ListItem",
         "position": 2,
         "name": "Careers",
-        "item": "https://www.tescostructures.com/careers"
+        "item": "https://www.tescostructures.com/careers/"
       }
     ]
   },
@@ -921,7 +921,7 @@ export const careersSchemas = [
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Construction & Engineering Jobs in Chennai | Tesco Careers",
-    "url": "https://www.tescostructures.com/careers",
+    "url": "https://www.tescostructures.com/careers/",
     "description": "Now hiring at Tesco Structures, Chennai —  structural, site & project engineers, BD and sales roles. Join a PEB and steel building team. Apply online today."
   }
 ];

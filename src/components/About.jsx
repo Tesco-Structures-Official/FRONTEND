@@ -13,7 +13,7 @@ const About = () => {
           <div className="section-badge gradient-badge">ABOUT TESCO STRUCTURES</div>
           <h2 className="section-title">Chennai's Go-To Team for <br/><span style={{ color: 'var(--primary-green)' }}>PEB & Tensile Structures</span></h2>
           <div className="section-description">
-            <p><Link to="/about-us" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>Tesco Structures</Link> has been working in steel for 15 years now. PEBs, tensile structures, that sort of thing. We're a Chennai outfit, but a good job will get us on the road to most parts of South India.</p>
+            <p><Link to="/about-us/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>Tesco Structures</Link> has been working in steel for 15 years now. PEBs, tensile structures, that sort of thing. We're a Chennai outfit, but a good job will get us on the road to most parts of South India.</p>
             <p style={{ marginTop: '15px' }}>We like to keep the work close. The design is ours. The steel gets fabricated by our own people, not farmed out to a third party. And when it's time to build, it's our crew up on the site. Could be a warehouse. Could be a factory shed. Could be a tensile canopy stretched over a car park. Same hands either way.</p>
             <p style={{ marginTop: '15px' }}>Fifteen years in, a few hundred projects done, and an ISO certificate on the wall. We'd rather show you the work than talk about it.</p>
           </div>

@@ -21,7 +21,7 @@ const PebHero = () => {
           </h1>
           
           <p className="peb-hero-desc">
-            <a href="/peb-contractors-in-chennai" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>Turnkey PEB contractors in Chennai</a> with 500+ completed projects across Tamil Nadu & South India. Faster delivery, lower cost, IS-code engineering —all under one contract.
+            <a href="/peb-contractors-in-chennai/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>Turnkey PEB contractors in Chennai</a> with 500+ completed projects across Tamil Nadu & South India. Faster delivery, lower cost, IS-code engineering —all under one contract.
           </p>
           
           <div className="peb-hero-actions">

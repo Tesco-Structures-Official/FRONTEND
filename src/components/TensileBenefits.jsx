@@ -23,7 +23,7 @@ const TensileBenefits = () => {
     },
     {
       id: '04',
-      title: 'Less steel, <a href="/civil-construction-services" style="color:var(--primary-green);font-weight:700">far less foundation work</a>',
+      title: 'Less steel, <a href="/civil-construction-services/" style="color:var(--primary-green);font-weight:700">far less foundation work</a>',
       icon: <Leaf size={40} className="benefit-icon" />,
       colorClass: 'bg-tensile-4'
     },

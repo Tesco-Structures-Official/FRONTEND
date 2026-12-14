@@ -19,7 +19,7 @@ const PebAbout = () => {
             
             <div className="peb-about-paragraphs">
               <p>
-                A PEB is a steel structure designed by software, fabricated off-site at an <a href="/about-us" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>ISO-certified factory</a>, and assembled on your plot using a precision bolted connection system. Every beam, column, and panel is made to exact size before any crew touches your site.
+                A PEB is a steel structure designed by software, fabricated off-site at an <a href="/about-us/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>ISO-certified factory</a>, and assembled on your plot using a precision bolted connection system. Every beam, column, and panel is made to exact size before any crew touches your site.
               </p>
               <p>
                 Conventional RCC takes 12-18 months. A well-managed PEB project in Chennai reaches structural handover in 8-14 weeks — same strength, 20-30% lower cost, and almost zero maintenance for 15-25 years.

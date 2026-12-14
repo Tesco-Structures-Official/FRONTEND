@@ -18,11 +18,11 @@ const AboutUsWhoWeAre = () => {
           </h2>
           
           <p className="who-description">
-            We're <a href="/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>Tesco Structures Pvt Ltd</a>, and for 15+ years we have been putting up steel buildings that do not let people down. <a href="/peb-contractors-in-chennai" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>Pre-Engineered Buildings (PEB)</a>, prefabricated structures, <a href="/tensile-roofing-chennai" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>tensile roofing</a>, multi-storey steel buildings — if it is made of steel and it has to last, we build it. And we stick with you the whole way, from that first rough sketch to the last bolt going in.
+            We're <a href="/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>Tesco Structures Pvt Ltd</a>, and for 15+ years we have been putting up steel buildings that do not let people down. <a href="/peb-contractors-in-chennai/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>Pre-Engineered Buildings (PEB)</a>, prefabricated structures, <a href="/tensile-roofing-chennai/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>tensile roofing</a>, multi-storey steel buildings — if it is made of steel and it has to last, we build it. And we stick with you the whole way, from that first rough sketch to the last bolt going in.
           </p>
           
           <p className="who-description">
-            A lot of our jobs are turnkey, which simply means you deal with one team instead of five. The warehouse, the factory, the showroom, the wide clear-span shed — our own people sort out the <a href="/architectural-design-structural-consultancy-chennai" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>architectural design</a>, structural consultancy, <a href="/civil-construction-services" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>civil construction</a> and MEP work. Nothing gets dropped between contractors, and the build wraps up when we said it would.
+            A lot of our jobs are turnkey, which simply means you deal with one team instead of five. The warehouse, the factory, the showroom, the wide clear-span shed — our own people sort out the <a href="/architectural-design-structural-consultancy-chennai/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>architectural design</a>, structural consultancy, <a href="/civil-construction-services/" style={{ color: 'var(--primary-green)', fontWeight: 700 }}>civil construction</a> and MEP work. Nothing gets dropped between contractors, and the build wraps up when we said it would.
           </p>
 
           <p className="who-description">
