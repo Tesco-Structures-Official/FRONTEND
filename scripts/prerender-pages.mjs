@@ -21,6 +21,7 @@ const ROUTES = [
   '/roofing-solutions-chennai',
   '/about-us',
   '/careers',
+  '/gallery',
   // PEB blog posts
   '/blog/best-peb-contractors-in-chennai-warehouses-factories-sheds',
   '/blog/best-peb-contractors-in-chennai',

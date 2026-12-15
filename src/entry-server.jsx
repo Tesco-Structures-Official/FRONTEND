@@ -2,6 +2,7 @@ import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router-dom';
 import { AppShell } from './App.jsx';
 import { getPostBySlug } from './data/blogPosts';
+import { gallerySchemas } from './pages/Gallery.jsx';
 import { homeSchemas, pebSchemas, tensileSchemas, civilSchemas, archSchemas, roofingSchemas, aboutSchemas, careersSchemas } from './seo/schemas';
 
 export function render(url) {
@@ -22,6 +23,7 @@ export const schemasByRoute = {
   '/roofing-solutions-chennai': roofingSchemas,
   '/about-us': aboutSchemas,
   '/careers': careersSchemas,
+  '/gallery': gallerySchemas,
 };
 
 // JSON-LD for any route: page schemas above, or a blog post's own schemas.

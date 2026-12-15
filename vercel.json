@@ -336,6 +336,11 @@
       "statusCode": 301
     },
     {
+      "source": "/gallery",
+      "destination": "/gallery/",
+      "statusCode": 301
+    },
+    {
       "source": "/blog/tensile-car-parking-shed-chennai",
       "destination": "/blog/tensile-car-parking-shed-chennai/",
       "statusCode": 301
@@ -479,6 +484,10 @@
     {
       "source": "/careers/",
       "destination": "/careers/index.html"
+    },
+    {
+      "source": "/gallery/",
+      "destination": "/gallery/index.html"
     },
     {
       "source": "/blog/best-peb-contractors-in-chennai-warehouses-factories-sheds/",

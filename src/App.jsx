@@ -14,6 +14,7 @@ import RoofingPage from './pages/RoofingPage';
 import Blog from './pages/Blog';
 import BlogPost from './pages/BlogPost';
 import Careers from './pages/Careers';
+import Gallery from './pages/Gallery';
 import ContactPage from './pages/ContactPage';
 import './App.css';
 
@@ -37,6 +38,7 @@ export function AppShell() {
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogPost />} />
           <Route path="/careers" element={<Careers />} />
+          <Route path="/gallery" element={<Gallery />} />
           <Route path="/contact" element={<ContactPage />} />
           {/* URL shown while the contact form thank-you popup is open. Same page,
               so a refresh or direct hit lands on the contact form, not the catch-all. */}

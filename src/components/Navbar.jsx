@@ -63,6 +63,7 @@ const Navbar = () => {
             </div>
           </div>
           <Link to="/blog" className={location.pathname === '/blog' ? 'active' : ''} onClick={() => setMenuOpen(false)}>Blog</Link>
+          <Link to="/gallery/" className={location.pathname === '/gallery/' || location.pathname === '/gallery' ? 'active' : ''} onClick={() => setMenuOpen(false)}>Gallery</Link>
           <Link to="/careers/" className={location.pathname === '/careers/' ? 'active' : ''} onClick={() => setMenuOpen(false)}>Careers</Link>
           <div className="mobile-only-contact-item">
             <Link to="/contact" className="contact-btn" onClick={() => setMenuOpen(false)}>Contact</Link>
