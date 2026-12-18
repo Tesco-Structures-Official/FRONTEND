@@ -8,7 +8,7 @@ import { Loading, Empty, Pill, Tabs } from './ui';
 import Modal, { Confirm } from './Modal';
 import { timeAgo, dateTime, phoneDigits, cap } from '../format';
 
-export default function Inbox({ kind, label, columns, details, filters = [], emptyText }) {
+export default function Inbox({ kind, label, columns, details, filters = [], emptyText, detailExtra }) {
   const { toast, refresh } = useApp();
   const [params, setParams] = useSearchParams();
   const [status, setStatus] = useState('all');
@@ -136,6 +136,7 @@ export default function Inbox({ kind, label, columns, details, filters = [], emp
               })}
               <div><dt>Received</dt><dd>{dateTime(open.createdAt)} ({timeAgo(open.createdAt)})</dd></div>
             </dl>
+            {detailExtra && detailExtra(open)}
             <label className="field">
               <span>Status</span>
               <select value={open.status} onChange={(e) => patch(open._id, { status: e.target.value })}>

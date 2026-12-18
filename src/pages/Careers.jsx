@@ -6,13 +6,14 @@ import {
   Clock,
   Building2,
   CheckCircle2,
-  UserCheck
+  UserCheck,
+  UploadCloud
 } from 'lucide-react';
 import { WEB3FORMS_KEY_CAREERS, WEB3FORMS_ENDPOINT } from '../web3FormsConfig';
 import Seo from '../components/Seo';
 import { careersSchemas } from '../seo/schemas';
 import jobsData from '../data/cms/jobs.json';
-import { saveToAdmin } from '../adminApi';
+import { saveApplication } from '../adminApi';
 import './Careers.css';
 
 // Job openings are managed from the admin panel (src/data/cms/jobs.json).
@@ -38,6 +39,21 @@ const Careers = () => {
     message: ''
   });
 
+  const [resume, setResume] = useState(null);
+  const RESUME_OK = /\.(pdf|docx?)$/i;
+
+  const handleResume = (e) => {
+    const file = e.target.files?.[0] || null;
+    if (file && (!RESUME_OK.test(file.name) || file.size > 5 * 1024 * 1024)) {
+      e.target.value = '';
+      setResume(null);
+      setStatus({ state: 'error', message: 'Please choose a PDF, DOC or DOCX resume up to 5 MB.' });
+      return;
+    }
+    setResume(file);
+    if (status.state === 'error') setStatus({ state: 'idle', message: '' });
+  };
+
   const handleInputChange = (e) => {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
@@ -48,18 +64,25 @@ const Careers = () => {
     setStatus({ state: 'sending', message: 'Submitting your application...' });
 
     try {
-      const payload = new FormData(formRef.current);
+      const form = formRef.current;
+      // Email to HR through Web3Forms (the resume itself is kept in the admin panel).
+      const payload = new FormData(form);
+      payload.delete('resume');
       payload.append('access_key', WEB3FORMS_KEY_CAREERS);
-      const entry = Object.fromEntries(new FormData(formRef.current));
+      if (resume) payload.append('resume', `${resume.name} — download it from the admin panel (Careers)`);
 
-      const res = await fetch(WEB3FORMS_ENDPOINT, { method: 'POST', body: payload });
-      const data = await res.json();
+      const [mail, saved] = await Promise.allSettled([
+        fetch(WEB3FORMS_ENDPOINT, { method: 'POST', body: payload }).then((res) => res.json()),
+        saveApplication(form),
+      ]);
+      const mailOk = mail.status === 'fulfilled' && mail.value?.success;
+      const savedOk = saved.status === 'fulfilled' && saved.value === true;
 
-      if (data.success) {
-        saveToAdmin('application', entry);
+      if (mailOk || savedOk) {
         setStatus({ state: 'success', message: 'Thank you! Your application has been submitted successfully.' });
         setFormData({ name: '', phone: '', email: '', service: DEFAULT_ROLE, location: 'Chennai', experience: '', message: '' });
-        formRef.current.reset();
+        setResume(null);
+        form.reset();
       } else {
         setStatus({ state: 'error', message: 'Sorry, something went wrong. Please try again or email your resume directly.' });
       }
@@ -274,6 +297,23 @@ const Careers = () => {
                   value={formData.message}
                   onChange={handleInputChange}
                 ></textarea>
+              </div>
+
+              <div className="form-group">
+                <label htmlFor="careers-resume">UPLOAD RESUME (OPTIONAL)</label>
+                <div className="file-upload-drag-zone">
+                  <input
+                    id="careers-resume"
+                    type="file"
+                    name="resume"
+                    className="file-hidden-input"
+                    accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                    onChange={handleResume}
+                  />
+                  <UploadCloud size={28} color="var(--primary-green)" aria-hidden="true" />
+                  <p>{resume ? resume.name : <>Drag &amp; drop your resume or <strong className="browse-txt">browse</strong></>}</p>
+                  <span>{resume ? `${resume.size < 1024 * 1024 ? `${Math.max(1, Math.round(resume.size / 1024))} KB` : `${(resume.size / 1024 / 1024).toFixed(1)} MB`} · click to change` : 'PDF, DOC or DOCX · up to 5 MB'}</span>
+                </div>
               </div>
 
               <button type="submit" className="submit-application-btn" disabled={status.state === 'sending'}>

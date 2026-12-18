@@ -1,10 +1,10 @@
 import { useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Plus, Pencil, Trash2, ArrowUp, ArrowDown, MapPin, Clock } from 'lucide-react';
+import { Plus, Pencil, Trash2, ArrowUp, ArrowDown, MapPin, Clock, Paperclip, Download } from 'lucide-react';
 import Inbox from '../components/Inbox';
 import { PageHeader, Tabs, Loading, Empty, Pill, useLoad } from '../components/ui';
 import Modal, { Confirm } from '../components/Modal';
-import { api } from '../api';
+import { api, download } from '../api';
 import { useApp } from '../context';
 import { timeAgo } from '../format';
 
@@ -29,8 +29,10 @@ export default function Careers() {
             { label: 'Applied for', width: '22%', get: (a) => a.role || '—' },
             { label: 'Experience', width: '12%', get: (a) => a.experience || '—' },
             { label: 'Location', width: '12%', get: (a) => a.location || '—' },
+            { label: 'Resume', width: '10%', get: (a) => (a.resume ? <span className="resume-chip"><Paperclip size={13} aria-hidden="true" /> Attached</span> : <span className="muted">—</span>) },
             { label: 'Received', width: '12%', className: 'muted nowrap', get: (a) => timeAgo(a.createdAt) },
           ]}
+          detailExtra={(a) => <ResumeBox a={a} />}
           details={[
             { label: 'Phone', get: (a) => a.phone },
             { label: 'Email', get: (a) => a.email },
@@ -42,6 +44,21 @@ export default function Careers() {
         />
       )}
     </>
+  );
+}
+
+function ResumeBox({ a }) {
+  const { toast } = useApp();
+  if (!a.resume) return <p className="muted small">No resume attached.</p>;
+  const kb = Math.max(1, Math.round(a.resume.size / 1024));
+  return (
+    <div className="resume-box">
+      <Paperclip size={18} aria-hidden="true" />
+      <span className="resume-name"><strong>{a.resume.filename}</strong><small>{kb >= 1024 ? `${(kb / 1024).toFixed(1)} MB` : `${kb} KB`}</small></span>
+      <button type="button" className="btn btn-sm btn-dark" onClick={() => download(`/api/admin/applications/${a._id}/resume`, a.resume.filename).catch((e) => toast(e.message, 'error'))}>
+        <Download size={15} aria-hidden="true" /> Download
+      </button>
+    </div>
   );
 }
 

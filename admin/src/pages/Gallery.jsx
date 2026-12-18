@@ -20,7 +20,10 @@ export default function Gallery() {
   const thumb = (p) => imageSrc(`/images/gallery/${p.file}-thumb.webp`);
 
   const upload = async (files) => {
-    const list = [...files].filter((f) => /^image\//.test(f.type));
+    const all = [...files];
+    const list = all.filter((f) => /^image\/(jpeg|png|webp)$/.test(f.type));
+    const skipped = all.filter((f) => !list.includes(f));
+    if (skipped.length) toast(`Skipped ${skipped.map((f) => f.name).join(', ')}: only JPG, PNG or WebP images can be added`, 'error');
     if (!list.length) return;
     let ok = 0;
     for (const [i, file] of list.entries()) {
