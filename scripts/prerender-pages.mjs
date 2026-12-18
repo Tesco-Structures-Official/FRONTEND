@@ -12,7 +12,12 @@ import { promises as fs } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-const ROUTES = [
+const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const readJson = async (rel) => JSON.parse(await fs.readFile(path.join(ROOT_DIR, rel), 'utf8'));
+const blogs = await readJson('src/data/cms/blogs.json');
+const seo = await readJson('src/data/cms/seo.json');
+
+const PAGES = [
   '/',
   '/peb-contractors-in-chennai',
   '/tensile-roofing-chennai',
@@ -22,34 +27,14 @@ const ROUTES = [
   '/about-us',
   '/careers',
   '/gallery',
-  // PEB blog posts
-  '/blog/best-peb-contractors-in-chennai-warehouses-factories-sheds',
-  '/blog/best-peb-contractors-in-chennai',
-  '/blog/turnkey-peb-contractors-in-chennai',
-  '/blog/best-peb-companies-in-chennai',
-  '/blog/peb-warehouse-construction-chennai',
-  '/blog/peb-builders-in-chennai',
-  '/blog/peb-companies-in-chennai',
-  '/blog/peb-specialists-chennai',
-  '/blog/reliable-peb-builders-in-chennai',
-  '/blog/pre-engineered-steel-buildings-time-cost',
-  '/blog/trusted-peb-construction-company-in-chennai',
-  // Tensile blog posts
-  '/blog/tensile-car-parking-shed-chennai',
-  '/blog/best-roofing-sheets-in-coimbatore',
-  '/blog/tensile-structure-chennai',
-  '/blog/tensile-roofing-coimbatore-guide',
-  '/blog/tensile-roofing-coimbatore',
-  '/blog/shingles-roofing-coimbatore',
-  '/blog/tensile-roofing-outdoor-structures',
-  '/blog/tensile-roofing-guide',
-  '/blog/future-of-tensile-roofing',
-  '/blog/tensile-roofing-parking-walkways-public-spaces',
-  '/blog/tensile-structure-in-chennai',
-  '/blog/types-of-tensile-roofing-structures',
+];
+const ROUTES = [
+  ...PAGES,
+  ...blogs.filter((b) => b.slug).map((b) => `/blog/${b.slug}`),
+  ...['/blog', '/contact'].filter((p) => seo[p]),
 ];
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const ROOT = ROOT_DIR;
 const DIST = path.join(ROOT, 'dist');
 const { render, schemasFor } = await import(
   pathToFileURL(path.join(ROOT, 'dist-ssr', 'entry-server.js')).href
@@ -78,6 +63,22 @@ for (const route of ROUTES) {
   if (route === '/') {
     // Homepage: index.html already carries its static SEO tags; add JSON-LD + body.
     html = await fs.readFile(path.join(DIST, 'index.html'), 'utf8');
+    const home = seo['/'];
+    if (home) {
+      const esc = (v) => v.replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const setMeta = (attr, name, value) => {
+        const re = new RegExp(`(<meta ${attr}="${name}" content=")[^"]*(" data-static-seo)`);
+        if (!re.test(html)) throw new Error(`prerender-pages /: ${name} tag not found in index.html`);
+        html = html.replace(re, `$1${esc(value)}$2`);
+      };
+      html = html.replace(/(<title data-static-seo>)[^<]*(<\/title>)/, `$1${esc(home.title)}$2`);
+      setMeta('name', 'description', home.description);
+      setMeta('property', 'og:title', home.title);
+      setMeta('property', 'og:description', home.description);
+      setMeta('name', 'twitter:title', home.title);
+      setMeta('name', 'twitter:description', home.description);
+      if (home.ogImage) { setMeta('property', 'og:image', home.ogImage); setMeta('name', 'twitter:image', home.ogImage); }
+    }
     html = html.replace('</head>', `    ${jsonLd}\n  </head>`);
   } else {
     if (!headTags.some((t) => t.includes('rel="canonical"'))) throw new Error(`prerender-pages ${route}: no canonical rendered`);

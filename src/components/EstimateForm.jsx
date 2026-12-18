@@ -1,5 +1,6 @@
 import { useState, useRef } from 'react';
 import { WEB3FORMS_KEY_SALES, WEB3FORMS_ENDPOINT } from '../web3FormsConfig';
+import { saveToAdmin } from '../adminApi';
 import './EstimateForm.css';
 
 const EstimateForm = () => {
@@ -13,11 +14,13 @@ const EstimateForm = () => {
     try {
       const payload = new FormData(formRef.current);
       payload.append('access_key', WEB3FORMS_KEY_SALES);
+      const entry = Object.fromEntries(new FormData(formRef.current));
 
       const res = await fetch(WEB3FORMS_ENDPOINT, { method: 'POST', body: payload });
       const data = await res.json();
 
       if (data.success) {
+        saveToAdmin('enquiry', { ...entry, source: 'estimate' });
         setStatus({ state: 'success', message: 'Thank you! Your estimate request has been sent.' });
         formRef.current.reset();
       } else {

@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Search, ChevronLeft, ChevronRight } from 'lucide-react';
 import { blogPosts } from '../data/blogPosts';
+import Seo from '../components/Seo';
+import seoOverrides from '../data/cms/seo.json';
 import './Blog.css';
 
 const categories = [
@@ -42,6 +44,9 @@ const Blog = () => {
 
   return (
     <div className="blog-page-container">
+      {seoOverrides['/blog'] && (
+        <Seo canonical="https://www.tescostructures.com/blog" ogUrl="https://www.tescostructures.com/blog" />
+      )}
       {/* Blog Hero Section */}
       <section className="blog-hero">
         <div className="blog-badge">Our Blog</div>

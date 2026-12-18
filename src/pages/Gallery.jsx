@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { ChevronLeft, ChevronRight, X, Expand } from 'lucide-react';
 import Seo from '../components/Seo';
+import galleryPhotos from '../data/cms/gallery.json';
 import './Gallery.css';
 
 const SITE = 'https://www.tescostructures.com';
@@ -9,58 +10,10 @@ const TITLE = 'Project Gallery | Tensile & Steel Structures | Tesco Structures';
 const DESCRIPTION =
   'See completed Tesco Structures projects: tensile stadium roofs, car parking sheds, car porch and entrance canopies, conical umbrellas and rooftop tensile roofs.';
 
-// Real project photos. width/height are the intrinsic size of the full image so
-// the browser reserves the right space and nothing is ever stretched.
-const PHOTOS = [
-  {
-    file: 'tensile-stadium-grandstand-roof',
-    title: 'Stadium Grandstand Tensile Roof',
-    category: 'Tensile Structure',
-    alt: 'Tensile membrane roof over a stadium grandstand built by Tesco Structures',
-    width: 1920,
-    height: 1080,
-  },
-  {
-    file: 'tensile-car-porch-canopy',
-    title: 'Residential Car Porch Canopy',
-    category: 'Car Porch',
-    alt: 'Cantilever tensile car porch canopy at a residence',
-    width: 1920,
-    height: 856,
-  },
-  {
-    file: 'conical-tensile-umbrella-park',
-    title: 'Conical Tensile Umbrellas',
-    category: 'Landscape Shade',
-    alt: 'Conical tensile umbrella shade structures in a park',
-    width: 1920,
-    height: 1080,
-  },
-  {
-    file: 'villa-tensile-entrance-canopy',
-    title: 'Villa Entrance Canopy',
-    category: 'Entrance Canopy',
-    alt: 'Tensile entrance canopy at a villa',
-    width: 1920,
-    height: 1080,
-  },
-  {
-    file: 'rooftop-arched-tensile-roof',
-    title: 'Rooftop Arched Tensile Roof',
-    category: 'Rooftop Structure',
-    alt: 'Arched steel truss rooftop with tensile membrane roofing',
-    width: 1920,
-    height: 1080,
-  },
-  {
-    file: 'tensile-car-parking-shed',
-    title: 'Tensile Car Parking Shed',
-    category: 'Car Parking',
-    alt: 'Tensile car parking shed covering parked cars',
-    width: 1920,
-    height: 1080,
-  },
-];
+// Real project photos, managed from the admin panel (src/data/cms/gallery.json).
+// width/height are the intrinsic size of the full image so the browser reserves
+// the right space and nothing is ever stretched.
+const PHOTOS = galleryPhotos;
 
 const full = (p) => `/images/gallery/${p.file}.webp`;
 const thumb = (p) => `/images/gallery/${p.file}-thumb.webp`;

@@ -490,50 +490,6 @@
       "destination": "/gallery/index.html"
     },
     {
-      "source": "/blog/best-peb-contractors-in-chennai-warehouses-factories-sheds/",
-      "destination": "/blog/best-peb-contractors-in-chennai-warehouses-factories-sheds/index.html"
-    },
-    {
-      "source": "/blog/best-peb-contractors-in-chennai/",
-      "destination": "/blog/best-peb-contractors-in-chennai/index.html"
-    },
-    {
-      "source": "/blog/turnkey-peb-contractors-in-chennai/",
-      "destination": "/blog/turnkey-peb-contractors-in-chennai/index.html"
-    },
-    {
-      "source": "/blog/best-peb-companies-in-chennai/",
-      "destination": "/blog/best-peb-companies-in-chennai/index.html"
-    },
-    {
-      "source": "/blog/peb-warehouse-construction-chennai/",
-      "destination": "/blog/peb-warehouse-construction-chennai/index.html"
-    },
-    {
-      "source": "/blog/peb-builders-in-chennai/",
-      "destination": "/blog/peb-builders-in-chennai/index.html"
-    },
-    {
-      "source": "/blog/peb-companies-in-chennai/",
-      "destination": "/blog/peb-companies-in-chennai/index.html"
-    },
-    {
-      "source": "/blog/peb-specialists-chennai/",
-      "destination": "/blog/peb-specialists-chennai/index.html"
-    },
-    {
-      "source": "/blog/reliable-peb-builders-in-chennai/",
-      "destination": "/blog/reliable-peb-builders-in-chennai/index.html"
-    },
-    {
-      "source": "/blog/pre-engineered-steel-buildings-time-cost/",
-      "destination": "/blog/pre-engineered-steel-buildings-time-cost/index.html"
-    },
-    {
-      "source": "/blog/trusted-peb-construction-company-in-chennai/",
-      "destination": "/blog/trusted-peb-construction-company-in-chennai/index.html"
-    },
-    {
       "source": "/blog/tensile-car-parking-shed-chennai/",
       "destination": "/blog/tensile-car-parking-shed-chennai/index.html"
     },
@@ -580,6 +536,58 @@
     {
       "source": "/blog/types-of-tensile-roofing-structures/",
       "destination": "/blog/types-of-tensile-roofing-structures/index.html"
+    },
+    {
+      "source": "/blog/best-peb-contractors-in-chennai-warehouses-factories-sheds/",
+      "destination": "/blog/best-peb-contractors-in-chennai-warehouses-factories-sheds/index.html"
+    },
+    {
+      "source": "/blog/turnkey-peb-contractors-in-chennai/",
+      "destination": "/blog/turnkey-peb-contractors-in-chennai/index.html"
+    },
+    {
+      "source": "/blog/best-peb-contractors-in-chennai/",
+      "destination": "/blog/best-peb-contractors-in-chennai/index.html"
+    },
+    {
+      "source": "/blog/best-peb-companies-in-chennai/",
+      "destination": "/blog/best-peb-companies-in-chennai/index.html"
+    },
+    {
+      "source": "/blog/peb-warehouse-construction-chennai/",
+      "destination": "/blog/peb-warehouse-construction-chennai/index.html"
+    },
+    {
+      "source": "/blog/peb-builders-in-chennai/",
+      "destination": "/blog/peb-builders-in-chennai/index.html"
+    },
+    {
+      "source": "/blog/peb-companies-in-chennai/",
+      "destination": "/blog/peb-companies-in-chennai/index.html"
+    },
+    {
+      "source": "/blog/peb-specialists-chennai/",
+      "destination": "/blog/peb-specialists-chennai/index.html"
+    },
+    {
+      "source": "/blog/reliable-peb-builders-in-chennai/",
+      "destination": "/blog/reliable-peb-builders-in-chennai/index.html"
+    },
+    {
+      "source": "/blog/pre-engineered-steel-buildings-time-cost/",
+      "destination": "/blog/pre-engineered-steel-buildings-time-cost/index.html"
+    },
+    {
+      "source": "/blog/trusted-peb-construction-company-in-chennai/",
+      "destination": "/blog/trusted-peb-construction-company-in-chennai/index.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/admin/index.html"
+    },
+    {
+      "source": "/admin/(.*)",
+      "destination": "/admin/index.html"
     },
     {
       "source": "/(.*)",

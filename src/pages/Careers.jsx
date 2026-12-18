@@ -11,109 +11,19 @@ import {
 import { WEB3FORMS_KEY_CAREERS, WEB3FORMS_ENDPOINT } from '../web3FormsConfig';
 import Seo from '../components/Seo';
 import { careersSchemas } from '../seo/schemas';
+import jobsData from '../data/cms/jobs.json';
+import { saveToAdmin } from '../adminApi';
 import './Careers.css';
 
-const jobOpenings = [
-  {
-    id: 'job-1',
-    title: 'Business Development Manager',
-    category: 'Executive',
-    location: 'Chennai',
-    type: 'Full-time',
-    desc: 'Lead the vision and strategic direction of Tesco Structure as we expand our footprint into global markets.',
-    icon: <Building size={20} color="#ff7e00" />
-  },
-  {
-    id: 'job-2',
-    title: 'Sales Coordinator',
-    category: 'Engineering',
-    location: 'Hybrid',
-    type: 'Full-time',
-    desc: 'Spearhead structural designs for complex steel and concrete projects using cutting-edge BIM technologies.',
-    icon: <Briefcase size={20} color="var(--primary-green)" />
-  },
-  {
-    id: 'job-3',
-    title: 'Design Engineering',
-    category: 'Management',
-    location: 'Site-Based',
-    type: 'Full-time',
-    desc: 'Oversee high-budget construction projects from inception to completion, ensuring excellence and safety.',
-    icon: <CheckCircle2 size={20} color="#2575fc" />
-  },
-  {
-    id: 'job-4',
-    title: 'Project Engineering',
-    category: 'Executive',
-    location: 'Chennai',
-    type: 'Full-time',
-    desc: 'Lead the vision and strategic direction of Tesco Structure as we expand our footprint into global markets.',
-    icon: <Building size={20} color="#ff7e00" />
-  },
-  {
-    id: 'job-5',
-    title: 'Project Coordinator',
-    category: 'Engineering',
-    location: 'Hybrid',
-    type: 'Full-time',
-    desc: 'Spearhead structural designs for complex steel and concrete projects using cutting-edge BIM technologies.',
-    icon: <Briefcase size={20} color="var(--primary-green)" />
-  },
-  {
-    id: 'job-6',
-    title: 'Site Engineering',
-    category: 'Management',
-    location: 'Site-Based',
-    type: 'Full-time',
-    desc: 'Oversee high-budget construction projects from inception to completion, ensuring excellence and safety.',
-    icon: <CheckCircle2 size={20} color="#2575fc" />
-  },
-  {
-    id: 'job-7',
-    title: 'Structural Engineering',
-    category: 'Executive',
-    location: 'Chennai',
-    type: 'Full-time',
-    desc: 'Lead the vision and strategic direction of Tesco Structure as we expand our footprint into global markets.',
-    icon: <Building size={20} color="#ff7e00" />
-  },
-  {
-    id: 'job-8',
-    title: 'Techno Commercial Manager',
-    category: 'Engineering',
-    location: 'Hybrid',
-    type: 'Full-time',
-    desc: 'Spearhead structural designs for complex steel and concrete projects using cutting-edge BIM technologies.',
-    icon: <Briefcase size={20} color="var(--primary-green)" />
-  },
-  {
-    id: 'job-9',
-    title: 'Business Development Associate',
-    category: 'Management',
-    location: 'Site-Based',
-    type: 'Full-time',
-    desc: 'Oversee high-budget construction projects from inception to completion, ensuring excellence and safety.',
-    icon: <CheckCircle2 size={20} color="#2575fc" />
-  },
-  {
-    id: 'job-10',
-    title: 'Sales Manager',
-    category: 'Executive',
-    location: 'Chennai',
-    type: 'Full-time',
-    desc: 'Lead the vision and strategic direction of Tesco Structure as we expand our footprint into global markets.',
-    icon: <Building size={20} color="#ff7e00" />
-  },
-  {
-    id: 'job-11',
-    title: 'Project Manager',
-    category: 'Engineering',
-    location: 'Hybrid',
-    type: 'Full-time',
-    desc: 'Spearhead structural designs for complex steel and concrete projects using cutting-edge BIM technologies.',
-    icon: <Briefcase size={20} color="var(--primary-green)" />
-  }
-];
+// Job openings are managed from the admin panel (src/data/cms/jobs.json).
+const JOB_ICONS = { Building, Briefcase, CheckCircle2 };
+const jobOpenings = jobsData.map((job) => {
+  const Icon = JOB_ICONS[job.icon] || Briefcase;
+  return { ...job, icon: <Icon size={20} color={job.iconColor} /> };
+});
+const DEFAULT_ROLE = jobOpenings.some((j) => j.title === 'Project Manager')
+  ? 'Project Manager'
+  : (jobOpenings[0]?.title || '');
 
 const Careers = () => {
   const formRef = useRef(null);
@@ -122,7 +32,7 @@ const Careers = () => {
     name: '',
     phone: '',
     email: '',
-    service: 'Project Manager',
+    service: DEFAULT_ROLE,
     location: 'Chennai',
     experience: '',
     message: ''
@@ -140,13 +50,15 @@ const Careers = () => {
     try {
       const payload = new FormData(formRef.current);
       payload.append('access_key', WEB3FORMS_KEY_CAREERS);
+      const entry = Object.fromEntries(new FormData(formRef.current));
 
       const res = await fetch(WEB3FORMS_ENDPOINT, { method: 'POST', body: payload });
       const data = await res.json();
 
       if (data.success) {
+        saveToAdmin('application', entry);
         setStatus({ state: 'success', message: 'Thank you! Your application has been submitted successfully.' });
-        setFormData({ name: '', phone: '', email: '', service: 'Project Manager', location: 'Chennai', experience: '', message: '' });
+        setFormData({ name: '', phone: '', email: '', service: DEFAULT_ROLE, location: 'Chennai', experience: '', message: '' });
         formRef.current.reset();
       } else {
         setStatus({ state: 'error', message: 'Sorry, something went wrong. Please try again or email your resume directly.' });

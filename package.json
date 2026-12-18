@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/make-spa-fallback.mjs && node scripts/prerender-pages.mjs",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/make-spa-fallback.mjs && node scripts/prerender-pages.mjs && vite build --config admin/vite.config.js",
     "prerender": "node scripts/prerender.mjs",
     "build:seo": "vite build && node scripts/make-spa-fallback.mjs && node scripts/prerender.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
-    "serve:seo": "node scripts/serve-seo.mjs"
+    "serve:seo": "node scripts/serve-seo.mjs",
+    "dev:admin": "vite --config admin/vite.config.js"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.7",

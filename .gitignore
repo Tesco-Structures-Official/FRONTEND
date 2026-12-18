@@ -17,6 +17,7 @@ architectural plans.pdf
 npm-debug.log*
 .env
 .env.*
+!.env.example
 
 # OS / editor
 .DS_Store

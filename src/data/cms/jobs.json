@@ -1,0 +1,112 @@
+[
+  {
+    "id": "job-1",
+    "title": "Business Development Manager",
+    "category": "Executive",
+    "location": "Chennai",
+    "type": "Full-time",
+    "desc": "Lead the vision and strategic direction of Tesco Structure as we expand our footprint into global markets.",
+    "icon": "Building",
+    "iconColor": "#ff7e00"
+  },
+  {
+    "id": "job-2",
+    "title": "Sales Coordinator",
+    "category": "Engineering",
+    "location": "Hybrid",
+    "type": "Full-time",
+    "desc": "Spearhead structural designs for complex steel and concrete projects using cutting-edge BIM technologies.",
+    "icon": "Briefcase",
+    "iconColor": "var(--primary-green)"
+  },
+  {
+    "id": "job-3",
+    "title": "Design Engineering",
+    "category": "Management",
+    "location": "Site-Based",
+    "type": "Full-time",
+    "desc": "Oversee high-budget construction projects from inception to completion, ensuring excellence and safety.",
+    "icon": "CheckCircle2",
+    "iconColor": "#2575fc"
+  },
+  {
+    "id": "job-4",
+    "title": "Project Engineering",
+    "category": "Executive",
+    "location": "Chennai",
+    "type": "Full-time",
+    "desc": "Lead the vision and strategic direction of Tesco Structure as we expand our footprint into global markets.",
+    "icon": "Building",
+    "iconColor": "#ff7e00"
+  },
+  {
+    "id": "job-5",
+    "title": "Project Coordinator",
+    "category": "Engineering",
+    "location": "Hybrid",
+    "type": "Full-time",
+    "desc": "Spearhead structural designs for complex steel and concrete projects using cutting-edge BIM technologies.",
+    "icon": "Briefcase",
+    "iconColor": "var(--primary-green)"
+  },
+  {
+    "id": "job-6",
+    "title": "Site Engineering",
+    "category": "Management",
+    "location": "Site-Based",
+    "type": "Full-time",
+    "desc": "Oversee high-budget construction projects from inception to completion, ensuring excellence and safety.",
+    "icon": "CheckCircle2",
+    "iconColor": "#2575fc"
+  },
+  {
+    "id": "job-7",
+    "title": "Structural Engineering",
+    "category": "Executive",
+    "location": "Chennai",
+    "type": "Full-time",
+    "desc": "Lead the vision and strategic direction of Tesco Structure as we expand our footprint into global markets.",
+    "icon": "Building",
+    "iconColor": "#ff7e00"
+  },
+  {
+    "id": "job-8",
+    "title": "Techno Commercial Manager",
+    "category": "Engineering",
+    "location": "Hybrid",
+    "type": "Full-time",
+    "desc": "Spearhead structural designs for complex steel and concrete projects using cutting-edge BIM technologies.",
+    "icon": "Briefcase",
+    "iconColor": "var(--primary-green)"
+  },
+  {
+    "id": "job-9",
+    "title": "Business Development Associate",
+    "category": "Management",
+    "location": "Site-Based",
+    "type": "Full-time",
+    "desc": "Oversee high-budget construction projects from inception to completion, ensuring excellence and safety.",
+    "icon": "CheckCircle2",
+    "iconColor": "#2575fc"
+  },
+  {
+    "id": "job-10",
+    "title": "Sales Manager",
+    "category": "Executive",
+    "location": "Chennai",
+    "type": "Full-time",
+    "desc": "Lead the vision and strategic direction of Tesco Structure as we expand our footprint into global markets.",
+    "icon": "Building",
+    "iconColor": "#ff7e00"
+  },
+  {
+    "id": "job-11",
+    "title": "Project Manager",
+    "category": "Engineering",
+    "location": "Hybrid",
+    "type": "Full-time",
+    "desc": "Spearhead structural designs for complex steel and concrete projects using cutting-edge BIM technologies.",
+    "icon": "Briefcase",
+    "iconColor": "var(--primary-green)"
+  }
+]

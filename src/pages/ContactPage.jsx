@@ -1,7 +1,10 @@
 import { useState, useRef } from 'react';
 import { Mail, Phone, MapPin, Building2, Send } from 'lucide-react';
 import { WEB3FORMS_KEY_SALES, WEB3FORMS_ENDPOINT } from '../web3FormsConfig';
+import { saveToAdmin } from '../adminApi';
 import ThankYouOverlay from '../components/ThankYouOverlay';
+import Seo from '../components/Seo';
+import seoOverrides from '../data/cms/seo.json';
 import './ContactPage.css';
 
 // URL shown while the thank-you popup is on screen.
@@ -30,11 +33,13 @@ const ContactPage = () => {
     try {
       const payload = new FormData(formRef.current);
       payload.append('access_key', WEB3FORMS_KEY_SALES);
+      const entry = Object.fromEntries(new FormData(formRef.current));
 
       const res = await fetch(WEB3FORMS_ENDPOINT, { method: 'POST', body: payload });
       const data = await res.json();
 
       if (data.success) {
+        saveToAdmin('enquiry', { ...entry, source: 'contact' });
         // Show a distinct URL while the thank-you popup is open (for GTM / analytics
         // conversion tracking). No route change, so this page stays mounted.
         window.history.pushState({}, '', THANK_YOU_PATH);
@@ -54,6 +59,9 @@ const ContactPage = () => {
 
   return (
     <div className="contact-page-wrapper">
+      {seoOverrides['/contact'] && (
+        <Seo canonical="https://www.tescostructures.com/contact" ogUrl="https://www.tescostructures.com/contact" />
+      )}
       
       {/* Top Split Section: Let's Build Strong Together + Inquiry Form */}
       <section className="contact-split-hero">

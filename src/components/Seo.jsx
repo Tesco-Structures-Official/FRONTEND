@@ -10,25 +10,45 @@
 // and injected as <script type="application/ld+json"> tags inside <head>.
 // They are removed on unmount / when the page changes so each route only
 // carries its own schema.
+//
+// Page titles and descriptions set in the admin panel (src/data/cms/seo.json,
+// keyed by the page's canonical path) take the place of the values passed in.
 import { useEffect } from 'react';
+import seoOverrides from '../data/cms/seo.json';
 
-const Seo = ({
-  title,
-  description,
-  canonical,
-  ogType = 'website',
-  ogTitle,
-  ogUrl,
-  ogImage,
-  ogDescription,
-  twitterCard = 'summary',
-  twitterTitle,
-  twitterSite,
-  twitterDescription,
-  twitterImage,
-  twitterImageAlt,
-  schemas = [],
-}) => {
+const SITE = 'https://www.tescostructures.com';
+
+const Seo = (props) => {
+  const key = props.canonical ? props.canonical.replace(SITE, '') : null;
+  const o = (key && seoOverrides[key]) || null;
+  const {
+    title,
+    description,
+    canonical,
+    ogType = 'website',
+    ogTitle,
+    ogUrl,
+    ogImage,
+    ogDescription,
+    twitterCard = 'summary',
+    twitterTitle,
+    twitterSite,
+    twitterDescription,
+    twitterImage,
+    twitterImageAlt,
+    schemas = [],
+  } = o
+    ? {
+        ...props,
+        title: o.title,
+        description: o.description,
+        ogTitle: o.title,
+        ogDescription: o.description,
+        twitterTitle: o.title,
+        twitterDescription: o.description,
+        ...(o.ogImage ? { ogImage: o.ogImage, twitterImage: o.ogImage } : {}),
+      }
+    : props;
   // index.html ships static homepage tags (data-static-seo) so they appear in the
   // raw source. Once this page's own tags are rendered, remove the static copies
   // so the head never holds two titles, descriptions or canonicals.
