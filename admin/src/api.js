@@ -1,6 +1,8 @@
 // Talks to the admin API (Backend folder, hosted on Render).
-// VITE_ADMIN_API_URL is set in Vercel's Environment Variables (and in .env locally).
-export const API_URL = (import.meta.env.VITE_ADMIN_API_URL || 'http://localhost:5000').replace(/\/+$/, '');
+// VITE_ADMIN_API_URL (Vercel Environment Variables / .env) overrides the address;
+// without it, live builds use the Render API below.
+const LIVE_API = 'https://backend-2p7h.onrender.com';
+export const API_URL = (import.meta.env.VITE_ADMIN_API_URL || (import.meta.env.PROD ? LIVE_API : 'http://localhost:5000')).replace(/\/+$/, '');
 
 const TOKEN_KEY = 'tesco_admin_token';
 

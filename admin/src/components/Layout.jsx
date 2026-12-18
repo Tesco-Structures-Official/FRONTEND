@@ -3,6 +3,8 @@ import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import { LayoutDashboard, Inbox, FileText, Images, Briefcase, Search, Settings, LogOut, Menu, X, ExternalLink } from 'lucide-react';
 import { useApp } from '../context';
 import PublishBar from './PublishBar';
+import logoLight from '../assets/logo-light.png';
+import logoDark from '../assets/logo-dark.png';
 
 const NAV = [
   { to: '/', label: 'Dashboard', icon: LayoutDashboard, end: true },
@@ -14,14 +16,9 @@ const NAV = [
   { to: '/settings', label: 'Settings', icon: Settings },
 ];
 
-export function Logo() {
+export function Logo({ variant = 'light', height = 34 }) {
   return (
-    <div className="logo">
-      <span className="logo-mark" aria-hidden="true">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F1215" strokeWidth="2.4" strokeLinecap="round"><path d="M4 20 L20 4" /><path d="M4 13 L13 4" /><path d="M11 20 L20 11" /></svg>
-      </span>
-      <span className="logo-text"><strong>TESCO</strong><small>STRUCTURES</small></span>
-    </div>
+    <img className="logo-img" src={variant === 'light' ? logoLight : logoDark} alt="Tesco Structures" height={height} style={{ height }} />
   );
 }
 
@@ -37,7 +34,7 @@ export default function Layout() {
     <div className="shell">
       <aside className={`sidebar ${open ? 'is-open' : ''}`}>
         <div className="sidebar-top">
-          <Logo />
+          <Logo height={36} />
           <button type="button" className="icon-btn sidebar-close" onClick={() => setOpen(false)} aria-label="Close menu"><X size={20} /></button>
         </div>
         <nav className="nav" aria-label="Admin">

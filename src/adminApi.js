@@ -3,8 +3,8 @@
 // this runs only after a successful send and never shows anything to the visitor.
 //
 // Set VITE_ADMIN_API_URL (e.g. https://tesco-admin-api.onrender.com) in Vercel's
-// Environment Variables. Without it, nothing is sent.
-const API = (import.meta.env.VITE_ADMIN_API_URL || '').replace(/\/+$/, '');
+// Environment Variables to use another address. Live builds default to the Render API.
+const API = (import.meta.env.VITE_ADMIN_API_URL || (import.meta.env.PROD ? 'https://backend-2p7h.onrender.com' : '')).replace(/\/+$/, '');
 
 export function saveToAdmin(kind, entry) {
   if (!API || typeof window === 'undefined') return;
